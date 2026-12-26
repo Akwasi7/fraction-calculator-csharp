@@ -1,4 +1,4 @@
-# INFO 3231 Programming Assignment 5 - Fraction (Program5)
+# Fraction Calculator - C#
 
 A C# program that creates Fraction objects and demonstrates that their methods work correctly.
 
